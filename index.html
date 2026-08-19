@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Bites — Premium Restaurant</title>
+  <meta name="description" content="Royal Bites - A premium dining experience with delicious food, special offers, and fast delivery." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-crown"></i> Royal <span>Bites</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#order" class="nav-cta">Order Now</a></li>
+      </ul>
+
+      <!-- Hamburger icon for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Welcome to</p>
+      <h1 class="hero-title">Royal Bites</h1>
+      <p class="hero-tagline">Where Every Bite Tells a Royal Story</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">
+          <i class="fa-solid fa-utensils"></i> Order Now
+        </a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">About Us</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Restaurant interior" />
+        </div>
+        <div class="about-text reveal">
+          <h3>A Royal Dining Experience Since 2010</h3>
+          <p>
+            At <strong>Royal Bites</strong>, we believe food is more than just a meal — it's an experience.
+            Our chefs craft every dish with passion, using the freshest ingredients and traditional recipes
+            blended with modern flavors.
+          </p>
+          <p>
+            From cozy family dinners to grand celebrations, we serve happiness on every plate.
+            Come taste the royalty!
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <h4>15+</h4>
+              <p>Years of Service</p>
+            </div>
+            <div class="stat">
+              <h4>50+</h4>
+              <p>Signature Dishes</p>
+            </div>
+            <div class="stat">
+              <h4>10K+</h4>
+              <p>Happy Customers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU SECTION ============ -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tasty Dishes</span>
+        <h2 class="section-title">Our Menu</h2>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Menu Item 1 -->
+        <div class="menu-card reveal">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Royal Pizza" />
+            <span class="badge">Bestseller</span>
+          </div>
+          <div class="menu-info">
+            <h3>Royal Pizza</h3>
+            <p>Hand-tossed pizza with mozzarella, fresh basil & premium toppings.</p>
+            <div class="menu-footer">
+              <span class="price">$14.99</span>
+              <a href="#order" class="btn btn-small">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 2 -->
+        <div class="menu-card reveal">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic Burger" />
+          </div>
+          <div class="menu-info">
+            <h3>Classic Burger</h3>
+            <p>Juicy beef patty with cheddar, lettuce, tomato & our secret sauce.</p>
+            <div class="menu-footer">
+              <span class="price">$9.99</span>
+              <a href="#order" class="btn btn-small">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 3 -->
+        <div class="menu-card reveal">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600" alt="Pasta Alfredo" />
+            <span class="badge">New</span>
+          </div>
+          <div class="menu-info">
+            <h3>Pasta Alfredo</h3>
+            <p>Creamy alfredo sauce with fettuccine, grilled chicken & parmesan.</p>
+            <div class="menu-footer">
+              <span class="price">$12.50</span>
+              <a href="#order" class="btn btn-small">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 4 -->
+        <div class="menu-card reveal">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Fresh Salad" />
+          </div>
+          <div class="menu-info">
+            <h3>Fresh Garden Salad</h3>
+            <p>Mixed greens, cherry tomatoes, avocado & house vinaigrette.</p>
+            <div class="menu-footer">
+              <span class="price">$7.99</span>
+              <a href="#order" class="btn btn-small">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 5 -->
+        <div class="menu-card reveal">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600" alt="Grilled Chicken" />
+          </div>
+          <div class="menu-info">
+            <h3>Grilled Chicken</h3>
+            <p>Marinated grilled chicken served with herbs & roasted vegetables.</p>
+            <div class="menu-footer">
+              <span class="price">$16.99</span>
+              <a href="#order" class="btn btn-small">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Item 6 -->
+        <div class="menu-card reveal">
+          <div class="menu-img">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Chocolate Dessert" />
+            <span class="badge">Popular</span>
+          </div>
+          <div class="menu-info">
+            <h3>Chocolate Lava Cake</h3>
+            <p>Warm molten chocolate cake served with vanilla ice cream.</p>
+            <div class="menu-footer">
+              <span class="price">$6.50</span>
+              <a href="#order" class="btn btn-small">Order</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SPECIAL OFFERS SECTION ============ -->
+  <section class="offers section" id="offers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Save More</span>
+        <h2 class="section-title">Special Offers</h2>
+      </div>
+
+      <div class="offers-grid">
+        <div class="offer-card reveal">
+          <div class="offer-icon"><i class="fa-solid fa-percent"></i></div>
+          <h3>20% OFF</h3>
+          <p>On all pizzas every Monday & Tuesday. Treat yourself to royal flavors!</p>
+          <span class="offer-code">Code: ROYAL20</span>
+        </div>
+
+        <div class="offer-card reveal">
+          <div class="offer-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Free Delivery</h3>
+          <p>Free home delivery on all orders above $25. Fast & fresh at your door.</p>
+          <span class="offer-code">Auto-applied</span>
+        </div>
+
+        <div class="offer-card reveal">
+          <div class="offer-icon"><i class="fa-solid fa-gift"></i></div>
+          <h3>Family Combo</h3>
+          <p>2 Pizzas + 2 Burgers + 4 Drinks at just $39.99. Save big with family!</p>
+          <span class="offer-code">Code: FAMILY39</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS SECTION ============ -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Absolutely the best food in town! The Royal Pizza is a must-try. Service is always top-notch."</p>
+          <div class="reviewer">
+            <div class="avatar">SA</div>
+            <div>
+              <h4>Sarah Ahmed</h4>
+              <span>Food Lover</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Royal Bites never disappoints. The ambiance is cozy and the flavors are simply royal!"</p>
+          <div class="reviewer">
+            <div class="avatar">MK</div>
+            <div>
+              <h4>Michael Khan</h4>
+              <span>Regular Customer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <p>"Fast delivery and amazing taste. The chocolate lava cake is to die for! Highly recommend."</p>
+          <div class="reviewer">
+            <div class="avatar">ER</div>
+            <div>
+              <h4>Emma Rodriguez</h4>
+              <span>Dessert Fan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Address</h4>
+              <p>123 Royal Street, Food City, FC 10001</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+92 3067092189</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>hello@royalbites.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Mon - Sun: 11:00 AM - 11:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Placeholder -->
+        <div class="map-wrapper reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1839510308754!2d-73.98784492412567!3d40.74844097138558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1700000000000"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Royal Bites Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ORDER CTA ============ -->
+  <section class="order-cta section" id="order">
+    <div class="container">
+      <h2>Ready to Taste the Royalty?</h2>
+      <p>Order your favorite meal now and get it delivered hot & fresh!</p>
+      <a href="https://wa.me/923067092189?text=Hi%20Royal%20Bites!%20I'd%20like%20to%20place%20an%20order."
+         target="_blank"
+         class="btn btn-primary btn-large">
+        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3><i class="fa-solid fa-crown"></i> Royal Bites</h3>
+        <p>Where every bite tells a royal story. Premium food, royal experience.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@royalbites.com</li>
+          <li><i class="fa-solid fa-location-dot"></i> 123 Royal Street</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Royal Bites. All Rights Reserved. | Made with <i class="fa-solid fa-heart"></i></p>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP BUTTON ============ -->
+  <a href="https://wa.me/923067092189?text=Hi%20Royal%20Bites!" target="_blank"
+     class="whatsapp-float" aria-label="Order on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
